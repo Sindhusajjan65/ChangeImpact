@@ -4,7 +4,7 @@
 
 ChangeImpact is a MERN stack web application that helps developers understand how changes in source code can affect other parts of a project.
 
-It analyzes source code, identifies dependencies between files, generates dependency graphs, and predicts the possible impact of code changes.
+It analyzes source code, identifies dependencies between files, generates dependency graphs, and estimates the potential impact and risk of code changes.
 
 ## 2. Objectives
 
@@ -62,23 +62,24 @@ The application follows a three-layer architecture:
 ## 7. Project Structure
 
 ```text
+
 ChangeImpact_/
 │
-├── client/
-│   ├── src/
-│   ├── public/
+├── client/                 # React frontend
+│   ├── src/                # React components and application code
+│   ├── public/             # Static assets
 │   └── package.json
 │
-├── server/
-│   ├── src/
+├── server/                 # Node.js and Express backend
+│   ├── src/                # Backend source code
 │   └── package.json
 │
-├── .env.example
+├── screenshots/            # Application screenshots
+├── CodeZero_Evidence/      # CodeZero development activities
+├── .env.example            # Environment variable template
 ├── .gitignore
 └── README.md
 ```
-
-*Note: Update this structure if your actual folders differ.*
 
 ## 8. Installation and Setup
 
@@ -152,9 +153,15 @@ npm run build
 
 ## 12. AI-Assisted Development
 
-CodeZero was used during development to assist with project inspection, understanding code structure, debugging and reviewing implementation.
+CodeZero was used during development to assist with:
 
-Suggestions were checked and project tests and builds were run to verify the application.
+- Project structure inspection.
+- Frontend development review.
+- Backend and API investigation.
+- Testing and debugging.
+- Production build verification.
+
+Development activities and independent verification details are documented in [CodeZero Activities](CodeZero_Evidence/CodeZero_Activities.md).
 
 ## 13. Conclusion
 
